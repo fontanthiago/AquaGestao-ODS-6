@@ -38,24 +38,17 @@ O sistema tem como referência o **ODS 6 – Água Potável e Saneamento**, esta
 AquaGestao/
 │
 ├── include/
-│   ├── modelos.h
-│   ├── entrada.h
-│   ├── armazenamento.h
-│   ├── estacoes.h
-│   ├── ligacoes.h
-│   ├── qualidade.h
-│   ├── ordens.h
-│   └── relatorios.h
+│   ├── estruturas.h
+│   ├── interface.h
+│   ├── persistencia.h
+│   ├── validacao.h
 │
 ├── src/
 │   ├── main.c
-│   ├── entrada.c
-│   ├── armazenamento.c
-│   ├── estacoes.c
-│   ├── ligacoes.c
-│   ├── qualidade.c
-│   ├── ordens.c
-│   └── relatorios.c
+│   ├── interface.c
+│   ├── memoria.c
+│   ├── persistencia.c
+│   ├── validacao.c
 │
 ├── dados/
 │
