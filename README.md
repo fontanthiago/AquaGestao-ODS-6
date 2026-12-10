@@ -111,10 +111,10 @@ Cada integrante será responsável pelo desenvolvimento de uma parte do sistema,
 
 | Integrante | Responsabilidade |
 |---|---|
-| Nome do integrante | Responsabilidade pelo módulo |
-| Nome do integrante | Responsabilidade pelo módulo |
-| Nome do integrante | Responsabilidade pelo módulo |
-| Nome do integrante | Responsabilidade pelo módulo |
+| Thiago Fontan   |   Persistência de Dados e Manipulação de Arquivos   |
+| Felipe Gustavo  | Arquitetura de Dados, Ponteiros e Alocação Dinâmica |
+| Cauã Brasileiro |   Interface, Validação e Recursos Avançados de C    |
+| Kauã Alves      |           Integração, Testes, Massa de Dados        |
 
 # 📌 Como será desenvolvido
 
