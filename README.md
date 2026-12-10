@@ -115,6 +115,8 @@ Cada integrante será responsável pelo desenvolvimento de uma parte do sistema,
 | Felipe Gustavo  | Arquitetura de Dados, Ponteiros e Alocação Dinâmica |
 | Cauã Brasileiro |   Interface, Validação e Recursos Avançados de C    |
 | Kauã Alves      |           Integração, Testes, Massa de Dados        |
+| Breno Cruz      |           Documentação e técnica do projeto         |
+
 
 # 📌 Como será desenvolvido
 
